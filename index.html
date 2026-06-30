@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alejandro Ramírez Football Studio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#000,#0f3d1f,#000);
+border-bottom:3px solid #1f7a3b;
+}
+
+header h1{
+font-size:3rem;
+color:#fff;
+}
+
+header p{
+margin-top:10px;
+color:#cfcfcf;
+font-size:1.1rem;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+padding:30px;
+}
+
+button{
+background:#0f3d1f;
+color:white;
+border:none;
+padding:15px;
+border-radius:12px;
+cursor:pointer;
+font-size:1rem;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+background:#1f7a3b;
+transform:scale(1.05);
+}
+
+.contenido{
+max-height:0;
+overflow:hidden;
+transition:.6s;
+margin:0 30px;
+}
+
+.contenido.activo{
+max-height:1200px;
+margin-bottom:20px;
+}
+
+.card{
+background:#111;
+border-left:5px solid #1f7a3b;
+padding:25px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(31,122,59,.3);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#38d16a;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-top:15px;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:40px;
+color:#888;
+}
+
+#reloj{
+font-size:1.2rem;
+margin-top:15px;
+color:#38d16a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ ALEJANDRO RAMÍREZ FOOTBALL STUDIO</h1>
+<p>17 años | Futbolista apasionado | Colores favoritos: Verde y Negro</p>
+<div id="reloj"></div>
+</header>
+
+<div class="menu">
+
+<button onclick="abrir('uno')">👤 Sobre Mí</button>
+<button onclick="abrir('dos')">🎯 Mi Misión</button>
+<button onclick="abrir('tres')">⚽ Entrenamientos</button>
+<button onclick="abrir('cuatro')">🏆 Logros</button>
+<button onclick="abrir('seis')">🧠 Habilidades</button>
+<button onclick="abrir('siete')">📸 Galería</button>
+<button onclick="abrir('nueve')">⭐ Reconocimientos</button>
+<button onclick="abrir('diez')">📞 Contacto</button>
+
+</div>
+
+<div id="uno" class="contenido">
+<div class="card">
+<h2>👤 Sobre Mí</h2>
+<p>
+Mi nombre es Alejandro Ramírez, tengo 17 años y soy un apasionado del fútbol.
+Desde pequeño he disfrutado este deporte porque me permite desarrollar disciplina,
+liderazgo y trabajo en equipo. Mi sueño es seguir creciendo como deportista y
+alcanzar metas importantes dentro del mundo del fútbol.
+</p>
+</div>
+</div>
+
+<div id="dos" class="contenido">
+<div class="card">
+<h2>🎯 Mi Misión</h2>
+<p>
+Inspirar a otros jóvenes a perseguir sus metas deportivas mediante la constancia,
+la dedicación y el esfuerzo. Creo que el fútbol es una herramienta para formar
+personas responsables y comprometidas.
+</p>
+</div>
+</div>
+
+<div id="tres" class="contenido">
+<div class="card">
+<h2>⚽ Entrenamientos</h2>
+<p>
+Realizo entrenamientos enfocados en velocidad, resistencia física, control del balón,
+pases precisos y definición frente al arco.
+</p>
+
+<img src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?auto=format&fit=crop&w=1200&q=80">
+</div>
+</div>
+
+<div id="cuatro" class="contenido">
+<div class="card">
+<h2>🏆 Logros</h2>
+<p>
+• Participación en torneos escolares.<br>
+• Reconocimiento por disciplina deportiva.<br>
+• Integrante destacado de equipos juveniles.<br>
+• Participación en competencias locales.
+</p>
+
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1200&q=80">
+</div>
+</div>
+
+<div id="cinco" class="contenido">
+<div class="card">
+<h2>📊 Estadísticas</h2>
+<p>
+⚽ Edad: 17 años<br>
+⚽ Posición favorita: Delantero<br>
+⚽ Color favorito: Verde y Negro<br>
+⚽ Entrenamientos por semana: 5<br>
+⚽ Objetivo: Convertirme en un jugador destacado
+</p>
+</div>
+</div>
+
+<div id="seis" class="contenido">
+<div class="card">
+<h2>🧠 Habilidades</h2>
+<p>
+✓ Velocidad<br>
+✓ Control del balón<br>
+✓ Tiros de larga distancia<br>
+✓ Trabajo en equipo<br>
+✓ Liderazgo dentro del campo<br>
+✓ Resistencia física
+</p>
+</div>
+</div>
+
+<div id="siete" class="contenido">
+<div class="card">
+<h2>📸 Galería</h2>
+
+<img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=1200&q=80">
+
+<br><br>
+
+<img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?auto=format&fit=crop&w=1200&q=80">
+
+<br><br>
+
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+</div>
+
+<div id="ocho" class="contenido">
+<div class="card">
+<h2>🎥 Video Destacado</h2>
+
+<iframe
+src="https://www.youtube.com/embed/0U0M9n5nF6w"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+
+<div id="nueve" class="contenido">
+<div class="card">
+<h2>⭐ Reconocimientos</h2>
+<p>
+Gracias a la disciplina y el compromiso he recibido reconocimientos por
+esfuerzo deportivo, compañerismo y dedicación durante entrenamientos y competencias.
+</p>
+</div>
+</div>
+
+<div id="diez" class="contenido">
+<div class="card">
+<h2>📞 Contacto</h2>
+<p>
+👤 Alejandro Ramírez<br>
+⚽ Football Studio<br>
+📍 Ciudad de México<br>
+📧 alejandrofutbol@email.com<br>
+📱 55 1234 5678
+</p>
+</div>
+</div>
+
+<footer>
+⚽ ALEJANDRO RAMÍREZ FOOTBALL STUDIO | PASIÓN POR EL FÚTBOL
+</footer>
+
+<script>
+
+function abrir(id){
+let seccion=document.getElementById(id);
+seccion.classList.toggle("activo");
+}
+
+function actualizarReloj(){
+const ahora=new Date();
+document.getElementById("reloj").innerHTML=
+"🕒 Hora actual: "+ahora.toLocaleTimeString();
+}
+
+setInterval(actualizarReloj,1000);
+actualizarReloj();
+
+</script>
+
+</body>
+</html>
